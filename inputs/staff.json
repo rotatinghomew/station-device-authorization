@@ -1,0 +1,61 @@
+{
+  "current": {
+    "subject": "engineer-22",
+    "org": "customer-prism",
+    "identity_verified": true
+  },
+  "other": {
+    "subject": "engineer-22",
+    "org": "customer-frame",
+    "identity_verified": true
+  },
+  "reservation": {
+    "reservation": "rv-88",
+    "work": "repair-14",
+    "customer": "customer-prism",
+    "asset": "c-19",
+    "installation": "i-43",
+    "interval_s": [
+      3,
+      40
+    ],
+    "actions": [
+      "report-calibration"
+    ]
+  },
+  "spare-reservation": {
+    "reservation": "rv-91",
+    "work": "repair-15",
+    "customer": "customer-frame",
+    "asset": "c-19",
+    "installation": "i-12",
+    "interval_s": [
+      6,
+      35
+    ],
+    "actions": [
+      "report-calibration"
+    ]
+  },
+  "previous-work": {
+    "work": "repair-10",
+    "customer": "customer-prism",
+    "asset": "c-19",
+    "installation": "i-42",
+    "interval_s": [
+      0,
+      46
+    ],
+    "actions": [
+      "report-calibration"
+    ]
+  },
+  "withdraw": {
+    "at": 28,
+    "reservation": "rv-88",
+    "customer": "customer-prism",
+    "subject": "super-19",
+    "identity_verified": true,
+    "action": "withdraw"
+  }
+}

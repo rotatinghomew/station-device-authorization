@@ -1,0 +1,36 @@
+{
+  "old-open": {
+    "asset": "c-19",
+    "installation": "i-42",
+    "batch": "cal-18",
+    "from": 14,
+    "phase": "opened"
+  },
+  "seen": {
+    "asset": "c-19",
+    "installation": "i-43",
+    "at": 22,
+    "phase": "seen"
+  },
+  "verified": {
+    "asset": "c-19",
+    "installation": "i-43",
+    "at": 32,
+    "phase": "ready"
+  },
+  "old-finish": {
+    "asset": "c-19",
+    "installation": "i-42",
+    "batch": "cal-18",
+    "at": 39,
+    "phase": "complete",
+    "value_um": 29.374
+  },
+  "old-late": {
+    "asset": "c-19",
+    "installation": "i-42",
+    "batch": "cal-19",
+    "from": 43,
+    "phase": "opened"
+  }
+}

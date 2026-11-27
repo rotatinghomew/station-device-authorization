@@ -1,0 +1,32 @@
+{
+  "previous": {
+    "customer": "customer-prism",
+    "asset": "c-19",
+    "hardware": "board-19",
+    "installation": "i-42",
+    "epoch": 2,
+    "reported_lost": false
+  },
+  "reserved": {
+    "customer": "customer-prism",
+    "asset": "c-19",
+    "hardware": "board-19b",
+    "installation": "i-43",
+    "epoch": 3,
+    "change_from": "i-42"
+  },
+  "spare": {
+    "customer": "customer-frame",
+    "asset": "c-19",
+    "hardware": "board-77",
+    "installation": "i-12",
+    "epoch": 3
+  },
+  "loss": {
+    "customer": "customer-prism",
+    "asset": "c-19",
+    "installation": "i-42",
+    "reported_lost": true,
+    "at": 41
+  }
+}

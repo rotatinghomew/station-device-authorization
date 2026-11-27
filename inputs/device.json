@@ -1,0 +1,29 @@
+{
+  "rack": {
+    "reservation": "rv-88",
+    "display": "L7N2-HT6A",
+    "private_ref": "ref-s-8",
+    "installation": "i-43",
+    "interval_s": 5
+  },
+  "neighbor": {
+    "reservation": "rv-91",
+    "display": "L7N2-GD8A",
+    "private_ref": "ref-s-9",
+    "installation": "i-12",
+    "interval_s": 5
+  },
+  "approval": {
+    "at": 17,
+    "reservation": "rv-88",
+    "display": "L7N2-HT6A",
+    "subject": "engineer-22",
+    "org": "customer-prism"
+  },
+  "poll": {
+    "at": 21,
+    "reservation": "rv-88",
+    "private_ref": "ref-s-8",
+    "installation": "i-43"
+  }
+}
