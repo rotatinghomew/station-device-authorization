@@ -51,11 +51,12 @@
     ]
   },
   "withdraw": {
-    "at": 28,
+    "at": 19,
     "reservation": "rv-88",
     "customer": "customer-prism",
     "subject": "super-19",
     "identity_verified": true,
-    "action": "withdraw"
+    "action": "withdraw",
+    "test_lane": "withdrawn-before-claim"
   }
 }

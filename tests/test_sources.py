@@ -61,6 +61,9 @@ FACTS = [
     ('assets', 'reserved', 'customer', 'assets', 'spare', 'customer', False),
     ('staff', 'reservation', 'reservation', 'device', 'approval', 'reservation', True),
     ('device', 'rack', 'installation', 'intake', 'verified', 'installation', True),
+    ('device', 'poll', 'private_ref', 'device', 'poll-again', 'private_ref', True),
+    ('device', 'reply-observation', 'delivery_ref', 'device', 'receipt', 'delivery_ref', True),
+    ('device', 'receipt', 'delivery_ref', 'intake', 'verified', 'delivery_ref', True),
     ('intake', 'old-open', 'batch', 'intake', 'old-finish', 'batch', True),
     ('intake', 'old-open', 'batch', 'intake', 'old-late', 'batch', False),
 ]

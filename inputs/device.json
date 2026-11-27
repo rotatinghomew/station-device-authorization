@@ -25,5 +25,27 @@
     "reservation": "rv-88",
     "private_ref": "ref-s-8",
     "installation": "i-43"
+  },
+  "reply-observation": {
+    "at": 21,
+    "reservation": "rv-88",
+    "installation": "i-43",
+    "delivery_ref": "issue-43",
+    "source": "device-gateway",
+    "state": "response-not-observed-by-device"
+  },
+  "poll-again": {
+    "at": 26,
+    "reservation": "rv-88",
+    "private_ref": "ref-s-8",
+    "installation": "i-43"
+  },
+  "receipt": {
+    "at": 26,
+    "reservation": "rv-88",
+    "installation": "i-43",
+    "delivery_ref": "issue-43",
+    "source": "station-i-43",
+    "state": "received"
   }
 }

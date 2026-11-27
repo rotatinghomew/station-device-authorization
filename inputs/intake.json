@@ -9,12 +9,13 @@
   "seen": {
     "asset": "c-19",
     "installation": "i-43",
-    "at": 22,
+    "at": 27,
     "phase": "seen"
   },
   "verified": {
     "asset": "c-19",
     "installation": "i-43",
+    "delivery_ref": "issue-43",
     "at": 32,
     "phase": "ready"
   },
