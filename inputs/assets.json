@@ -28,5 +28,13 @@
     "installation": "i-42",
     "reported_lost": true,
     "at": 41
+  },
+  "loss-before-ready": {
+    "customer": "customer-prism",
+    "asset": "c-19",
+    "installation": "i-42",
+    "reported_lost": true,
+    "at": 30,
+    "test_lane": "reported-lost-first"
   }
 }

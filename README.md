@@ -6,7 +6,7 @@
 
 `inputs/` 中每份 JSON 以该来源自己的记录编号为键。记录编号作用于对应来源，检测时可同时查询原始编号与业务引用。相关内容均为合成，回环只读来源用于本机开发。
 
-- `assets.json`。asset 为客户资产号，installation 为已核验接入的安装实例，hardware 标明资产台上的硬件。change_from 记录有计划替代的旧安装，reported_lost 指用户发起报失。
+- `assets.json`。asset 为客户资产号，installation 为已核验接入的安装实例，hardware 标明资产台上的硬件。change_from 记录有计划替代的旧安装，reported_lost 指用户发起报失。test_lane 标记与正常换装记录独立的报失演练。
 - `staff.json`。一个人员可切换机构上下文。identity_verified 由本机认证端确认。工单和安装预约分开，预约带可领取期限，动作从系统登记取值。 withdraw 是另一次办理可以输入的主管撤回事实。
 - `device.json`。设备授权的演练显示短码与设备端私有引用分别标识；private_ref 是本地测试引用，不是真实凭据。现场确认记录使用同一个 reservation，at 为演练时钟秒数。间隔值以秒计。
 - `intake.json`。校准台按实际连接的安装确认身份。seen 表示观察到连接，ready 表示已核实可以受理该安装的报送。每批记录有本地批次号、开始时刻、安装和资产。
